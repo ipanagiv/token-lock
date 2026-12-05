@@ -6,7 +6,7 @@ import WalletConnect from '../components/WalletConnect';
 import TokenLock from '../components/TokenLock';
 import TransactionHistory from '../components/TransactionHistory';
 
-function getLibrary(provider: any) {
+function getLibrary(provider: ethers.providers.ExternalProvider) {
   return new ethers.providers.Web3Provider(provider);
 }
 

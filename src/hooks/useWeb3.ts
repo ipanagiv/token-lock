@@ -130,6 +130,6 @@ export const useWeb3 = () => {
     unlockTokens,
     fetchBalances,
     getEtherscanUrl: (txHash: string) => 
-      chainId ? `${ETHERSCAN_URLS[chainId]}/tx/${txHash}` : '',
+      chainId && ETHERSCAN_URLS[chainId] ? `${ETHERSCAN_URLS[chainId]}/tx/${txHash}` : '',
   };
 }; 
