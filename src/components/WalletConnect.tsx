@@ -52,7 +52,7 @@ const WalletConnect = () => {
             Connected: {account?.slice(0, 6)}...{account?.slice(-4)}
           </div>
           <div className="text-sm">
-            Network: {chainId ? NETWORK_NAMES[chainId] : 'Unknown'}
+            Network: {(chainId && NETWORK_NAMES[chainId]) || 'Unknown'}
           </div>
           <button
             onClick={disconnect}

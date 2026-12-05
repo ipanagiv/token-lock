@@ -25,11 +25,11 @@ export const CONTRACT_ADDRESSES = {
 };
 
 // Network names
-export const NETWORK_NAMES = {
+export const NETWORK_NAMES: Record<number, string> = {
   11155111: 'Sepolia Testnet',
 };
 
 // Etherscan URLs for transaction links
-export const ETHERSCAN_URLS = {
+export const ETHERSCAN_URLS: Record<number, string> = {
   11155111: 'https://sepolia.etherscan.io',
 }; 
